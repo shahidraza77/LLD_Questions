@@ -25,7 +25,7 @@ class ParkingLot {
     }
 
     public Ticket parkVehicle(Vehicle vehicle) {
-        ParkingSpot spot = allocationStrategy.findSpot(vehicle, this);
+        ParkingSpot spot = allocationStrategy.findSpot(vehicle, spots);
         if (spot == null) {
             throw new IllegalStateException("No spot available for " + vehicle.getVehicleType());
         }
